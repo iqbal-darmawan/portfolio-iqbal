@@ -24,7 +24,7 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Iqbal Darmawan — IT Application Management at Bank Jatim & Fullstack Developer",
+    default: "Iqbal Darmawan — IT Application Management Digital at Bank Jatim & Fullstack Developer",
     template: "%s | Iqbal Darmawan",
   },
   description,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "Iqbal Darmawan",
     "Iqbal Darmawan portfolio",
     "Bank Jatim",
-    "IT Application Management",
+    "IT Application Management Digital",
     "OutSystems Developer",
     "OutSystems Indonesia",
     "Low-code Developer",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     type: "profile",
     url: siteUrl,
     siteName: "Iqbal Darmawan",
-    title: "Iqbal Darmawan — IT Application Management & Fullstack Developer",
+    title: "Iqbal Darmawan — IT Application Management Digital & Fullstack Developer",
     description,
     locale: "en_US",
     alternateLocale: ["id_ID"],
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Iqbal Darmawan — IT Application Management & Fullstack Developer",
+    title: "Iqbal Darmawan — IT Application Management Digital & Fullstack Developer",
     description,
   },
   robots: {
@@ -87,7 +87,7 @@ const personJsonLd = {
   name: profile.name,
   url: siteUrl,
   image: `${siteUrl}/profile.jpg`,
-  jobTitle: "IT Application Management & Partnership",
+  jobTitle: "IT Application Management Digital",
   worksFor: { "@type": "Organization", name: "Bank Jatim", url: "https://www.bankjatim.co.id" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Politeknik Elektronika Negeri Surabaya" },
   address: { "@type": "PostalAddress", addressLocality: "Surabaya", addressCountry: "ID" },

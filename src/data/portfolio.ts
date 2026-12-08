@@ -38,7 +38,7 @@ export type TimelineItem = {
 
 export const experience: TimelineItem[] = [
   {
-    title: "IT Application Management & Partnership",
+    title: "IT Application Management Digital",
     org: "Bank Jatim",
     period: "July 2025 — Present",
     current: true,
