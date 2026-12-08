@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { BrandMark } from "@/lib/brand-mark";
 
-export const alt = "Iqbal Darmawan — IT Application Management & Partnership at Bank Jatim";
+export const alt = "Iqbal Darmawan — IT Application Management Digital at Bank Jatim";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,7 +28,7 @@ export default function OpengraphImage() {
           Iqbal Darmawan
         </div>
         <div style={{ display: "flex", fontSize: 38, marginTop: 16, color: "#FD8B51", fontWeight: 700 }}>
-          IT Application Management & Partnership · Bank Jatim
+          IT Application Management Digital · Bank Jatim
         </div>
         <div style={{ display: "flex", fontSize: 30, marginTop: 14, color: "#b8b3c4" }}>
           Fullstack & OutSystems Developer · Designer

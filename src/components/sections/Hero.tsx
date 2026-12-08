@@ -107,7 +107,7 @@ export function Hero() {
             <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
           </span>
           <Building2 size={14} />
-          Now at Bank Jatim — IT Application Management & Partnership
+          Now at Bank Jatim — IT Application Management Digital
         </motion.div>
 
         <h1 className="font-[family-name:var(--font-poppins)] text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl lg:text-8xl">

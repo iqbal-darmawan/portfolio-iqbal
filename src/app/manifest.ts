@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Iqbal Darmawan — Portfolio",
     short_name: "Iqbal",
-    description: "Portfolio of Iqbal Darmawan — IT Application Management & Partnership at Bank Jatim, Fullstack Developer.",
+    description: "Portfolio of Iqbal Darmawan — IT Application Management Digital at Bank Jatim, Fullstack Developer.",
     start_url: "/",
     display: "standalone",
     background_color: "#0a0a0f",
